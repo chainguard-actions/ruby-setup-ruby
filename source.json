@@ -1,6 +1,16 @@
 {
   "owner": "ruby",
   "repo": "setup-ruby",
-  "version": "",
-  "url": "https://github.com/ruby/setup-ruby"
+  "version": "v1.349.0",
+  "commit_sha": "d04e0ade5751d863a3a446549819cebffb0a6973",
+  "url": "https://github.com/ruby/setup-ruby",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/ruby/setup-ruby/v1.349.0/sha256-e8ee64ac498084069997691360ada3103cd795401db0cdd44888f04c15189370.tar.gz",
+    "sha256": "e8ee64ac498084069997691360ada3103cd795401db0cdd44888f04c15189370",
+    "size_bytes": 655095
+  }
 }
