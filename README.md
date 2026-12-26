@@ -49,6 +49,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v1.348.0 | [`v1.348.0`](https://github.com/chainguard-actions/ruby-setup-ruby/tree/v1.348.0) | [`7eaac3f`](https://github.com/ruby/setup-ruby/commit/7eaac3fe3108dfb746bef3a3c1a21344d57923c7) | [`HARDENING.md`](https://github.com/chainguard-actions/ruby-setup-ruby/blob/v1.348.0/HARDENING.md) |
 | v1.349.0 | [`v1.349.0`](https://github.com/chainguard-actions/ruby-setup-ruby/tree/v1.349.0) | [`d04e0ad`](https://github.com/ruby/setup-ruby/commit/d04e0ade5751d863a3a446549819cebffb0a6973) | [`HARDENING.md`](https://github.com/chainguard-actions/ruby-setup-ruby/blob/v1.349.0/HARDENING.md) |
 | v1.351.0 | [`v1.351.0`](https://github.com/chainguard-actions/ruby-setup-ruby/tree/v1.351.0) | [`c04864c`](https://github.com/ruby/setup-ruby/commit/c04864c8440636611d91260c6d4f607989d5d39e) | [`HARDENING.md`](https://github.com/chainguard-actions/ruby-setup-ruby/blob/v1.351.0/HARDENING.md) |
+| v1.353.0 | [`v1.353.0`](https://github.com/chainguard-actions/ruby-setup-ruby/tree/v1.353.0) | [`34b365e`](https://github.com/ruby/setup-ruby/commit/34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b) | [`HARDENING.md`](https://github.com/chainguard-actions/ruby-setup-ruby/blob/v1.353.0/HARDENING.md) |
 
 ## Privacy
 
